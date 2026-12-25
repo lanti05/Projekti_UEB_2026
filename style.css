@@ -82,3 +82,159 @@ body {
 .site-footer {
   padding: 1rem 5%;
 }
+
+.about-section,
+.benefits-section {
+  padding: 3rem 5%;
+}
+
+.about-section {
+  background: #ffffff;
+}
+
+.about-content {
+  max-width: 720px;
+}
+
+.section-label {
+  margin: 0 0 0.5rem;
+  color: #174e75;
+  font-weight: bold;
+}
+
+.about-section h2,
+.benefits-section h2 {
+  margin: 0 0 1rem;
+}
+
+.about-content p:not(.section-label),
+.benefit-card p {
+  line-height: 1.6;
+  color: #43576a;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 1rem;
+}
+
+.benefit-card {
+  padding: 1.25rem;
+  border: 1px solid #d6e1e9;
+  border-radius: 0.75rem;
+  background: #ffffff;
+}
+
+.benefit-card h3 {
+  margin: 0;
+  color: #174e75;
+}
+
+.benefit-card p {
+  margin: 0.5rem 0 0;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2rem;
+  padding: 3rem 8%;
+  background: linear-gradient(120deg, #e5eff7, #f4f8fa);
+}
+
+.hero h1 {
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  line-height: 1.08;
+  color: #173f5a;
+  margin-bottom: 1rem;
+}
+
+.hero-copy > p {
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: #43576a;
+  margin-bottom: 1.5rem;
+}
+
+.hero-illustration,
+.section-illustration {
+  display: block;
+  width: clamp(130px, 19vw, 220px);
+  height: auto;
+  justify-self: center;
+}
+
+.about-section {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.benefits-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.benefits-heading .section-illustration {
+  width: clamp(110px, 13vw, 150px);
+}
+
+.benefit-icon {
+  display: block;
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  background: #e5eff7;
+  color: #174e75;
+}
+
+.hero-illustration,
+.section-illustration,
+.benefit-card {
+  transition: transform 240ms ease, box-shadow 240ms ease;
+}
+
+@media (hover: hover) {
+  .hero-illustration:hover,
+  .section-illustration:hover {
+    transform: translateY(-3px);
+  }
+
+  .benefit-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #174e7514;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 2.5rem 5%;
+    gap: 1rem;
+  }
+
+  .hero-illustration {
+    width: 150px;
+  }
+
+  .about-section {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-illustration,
+  .section-illustration,
+  .benefit-card {
+    transition: none;
+    transform: none;
+  }
+}
