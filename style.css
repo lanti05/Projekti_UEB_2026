@@ -175,3 +175,7 @@ button.button:hover {
     transition: none;
   }
 }
+
+#continue-booking[hidden] {
+  display: none;
+}
