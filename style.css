@@ -82,3 +82,96 @@ body {
 .site-footer {
   padding: 1rem 5%;
 }
+
+.quote-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 5%;
+}
+
+.quote-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.quote-form,
+.quote-summary {
+  padding: 1.5rem;
+  border: 1px solid #d5dfe8;
+  border-radius: 0.5rem;
+  background: #ffffff;
+}
+
+.quote-form h2,
+.quote-summary h2 {
+  margin-top: 0;
+}
+
+.quote-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  padding: 0.65rem;
+  border: 1px solid #8999a8;
+  border-radius: 0.3rem;
+  font: inherit;
+  background: #ffffff;
+  color: inherit;
+}
+
+.check-field {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+button.button {
+  align-self: flex-start;
+  font: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button.button:hover {
+  background: #103c5b;
+}
+
+:focus-visible {
+  outline: 3px solid #2378b3;
+  outline-offset: 2px;
+}
+
+.nav-links a[aria-current="page"] {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .quote-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .quote-form,
+  .quote-summary {
+    padding: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button.button {
+    transition: none;
+  }
+}

@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Estimate the cost of your next move with the MoveEasy quote calculator.">
+  <title>Get a Quote | MoveEasy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="brand" href="index.html">MoveEasy</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Our Services</a></li>
+        <li><a href="quote.html" aria-current="page">Get a Quote</a></li>
+        <li><a href="vehicles.html">Vehicles</a></li>
+        <li><a href="booking.html">Book a Move</a></li>
+        <li><a href="bookings.html">My Bookings</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="quote-page">
+    <h1>Get a Quote</h1>
+    <p>Enter your moving details to estimate the cost of your move.</p>
+    <div class="quote-layout">
+      <form id="quote-form" class="quote-form">
+        <h2>Moving details</h2>
+        <div class="form-field">
+          <label for="service">Service</label>
+          <select id="service" name="service" required>
+            <option value="">Choose a service</option>
+            <option value="house">House Moving</option>
+            <option value="apartment">Apartment Moving</option>
+            <option value="office">Office Moving</option>
+            <option value="furniture">Furniture Transport</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="rooms">Number of rooms</label>
+          <input id="rooms" name="rooms" type="number" min="1" max="20" value="1" required>
+        </div>
+        <div class="form-field">
+          <label for="distance">Distance (km)</label>
+          <input id="distance" name="distance" type="number" min="1" max="2000" required>
+        </div>
+        <div class="form-field">
+          <label for="floors">Floors to carry items</label>
+          <input id="floors" name="floors" type="number" min="0" max="50" value="0" required>
+        </div>
+        <label class="check-field"><input type="checkbox" name="elevator"> Elevator available</label>
+        <label class="check-field"><input type="checkbox" name="packing"> Add packing service</label>
+        <button class="button" type="submit">Calculate estimate</button>
+      </form>
+      <section class="quote-summary" aria-labelledby="summary-title">
+        <h2 id="summary-title">Cost summary</h2>
+        <p id="quote-result" aria-live="polite">Fill in the form to see your estimate.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><p>&copy; MoveEasy</p></footer>
+</body>
+</html>
