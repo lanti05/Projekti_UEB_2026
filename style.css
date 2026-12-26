@@ -179,3 +179,24 @@ button.button:hover {
 #continue-booking[hidden] {
   display: none;
 }
+
+.cost-breakdown {
+  margin: 1rem 0;
+}
+
+.cost-breakdown[hidden] {
+  display: none;
+}
+
+.cost-breakdown div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #d5dfe8;
+}
+
+.cost-breakdown dd {
+  margin: 0;
+  font-weight: bold;
+}

@@ -1,6 +1,7 @@
 ﻿const quoteForm = document.querySelector("#quote-form");
 const quoteResult = document.querySelector("#quote-result");
 const continueBooking = document.querySelector("#continue-booking");
+const costBreakdown = document.querySelector("#cost-breakdown");
 
 const basePrices = {
   house: 80,
@@ -30,12 +31,19 @@ function calculateQuote() {
   const packingCost = packing ? rooms * 12 : 0;
   const total = base + roomCost + distanceCost + floorCost + packingCost;
 
-  return { service, rooms, distance, floors, elevator, packing, total: Number(total.toFixed(2)) };
+  const costs = { base, rooms: roomCost, distance: distanceCost, floors: floorCost, packing: packingCost };
+  return { service, rooms, distance, floors, elevator, packing, total: Number(total.toFixed(2)), costs };
 }
 
 function updateSummary() {
   const quote = calculateQuote();
   continueBooking.hidden = !quote;
+  costBreakdown.hidden = !quote;
+  if (quote) {
+    Object.entries(quote.costs).forEach(([name, amount]) => {
+      document.querySelector("#cost-" + name).textContent = "€" + amount.toFixed(2);
+    });
+  }
   quoteResult.textContent = quote
     ? `Estimated total: €${quote.total.toFixed(2)}`
     : "Fill in the form to see your estimate.";
