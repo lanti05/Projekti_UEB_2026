@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare MoveEasy vans and trucks by capacity and base price.">
+  <title>Vehicles | MoveEasy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="vehicles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="brand" href="index.html">MoveEasy</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Our Services</a></li>
+        <li><a href="quote.html">Get a Quote</a></li>
+        <li><a href="vehicles.html" aria-current="page">Vehicles</a></li>
+        <li><a href="booking.html">Book a Move</a></li>
+        <li><a href="bookings.html">My Bookings</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="vehicle-symbols" aria-hidden="true">
+    <symbol id="van" viewBox="0 0 240 120">
+      <path d="M18 86V40Q18 30 30 30H151Q164 30 174 43L192 64H211Q222 64 222 76V91H18Z" fill="currentColor"/>
+      <path d="M144 39H155Q163 39 170 49L180 62H144Z" fill="#dbeaf4"/>
+      <path d="M33 45H126M33 54H126" stroke="#ffffff" stroke-opacity=".45" stroke-width="3"/>
+      <circle cx="57" cy="91" r="16" fill="#263746"/><circle cx="57" cy="91" r="7" fill="#b9c9d5"/>
+      <circle cx="188" cy="91" r="16" fill="#263746"/><circle cx="188" cy="91" r="7" fill="#b9c9d5"/>
+    </symbol>
+    <symbol id="truck" viewBox="0 0 240 120">
+      <rect x="12" y="19" width="140" height="68" rx="4" fill="currentColor"/>
+      <path d="M156 43H185L205 63H220Q228 63 228 74V91H156Z" fill="currentColor"/>
+      <path d="M164 49H182L196 63H164Z" fill="#dbeaf4"/>
+      <path d="M24 34H139M24 44H139" stroke="#ffffff" stroke-opacity=".45" stroke-width="3"/>
+      <circle cx="51" cy="91" r="16" fill="#263746"/><circle cx="51" cy="91" r="7" fill="#b9c9d5"/>
+      <circle cx="190" cy="91" r="16" fill="#263746"/><circle cx="190" cy="91" r="7" fill="#b9c9d5"/>
+    </symbol>
+  </svg>
+
+  <main class="vehicles-page">
+    <h1>Vehicle Selection</h1>
+    <p>Compare our vehicles and choose one that fits your move.</p>
+    <div class="vehicle-filter">
+      <label for="capacity-filter">Minimum capacity</label>
+      <select id="capacity-filter">
+        <option value="0">All vehicles</option>
+        <option value="3">3 m³</option>
+        <option value="6">6 m³</option>
+        <option value="12">12 m³</option>
+        <option value="20">20 m³</option>
+      </select>
+    </div>
+    <p id="vehicle-status" role="status">Choose a vehicle to save your selection.</p>
+    <section class="vehicle-grid" aria-label="Available vehicles">
+      <article class="vehicle-card" data-capacity="3">
+        <svg class="vehicle-image" viewBox="0 0 240 120" aria-hidden="true"><use href="#van"></use></svg>
+        <h2>Small Van</h2>
+        <p>Capacity: 3 m³</p>
+        <p>Base price: €40</p>
+        <button class="button" type="button" data-vehicle="small-van" aria-pressed="false">Select Vehicle</button>
+      </article>
+      <article class="vehicle-card" data-capacity="6">
+        <svg class="vehicle-image" viewBox="0 0 240 120" aria-hidden="true"><use href="#van"></use></svg>
+        <h2>Medium Van</h2>
+        <p>Capacity: 6 m³</p>
+        <p>Base price: €65</p>
+        <button class="button" type="button" data-vehicle="medium-van" aria-pressed="false">Select Vehicle</button>
+      </article>
+      <article class="vehicle-card" data-capacity="12">
+        <svg class="vehicle-image" viewBox="0 0 240 120" aria-hidden="true"><use href="#truck"></use></svg>
+        <h2>Small Truck</h2>
+        <p>Capacity: 12 m³</p>
+        <p>Base price: €100</p>
+        <button class="button" type="button" data-vehicle="small-truck" aria-pressed="false">Select Vehicle</button>
+      </article>
+      <article class="vehicle-card" data-capacity="20">
+        <svg class="vehicle-image" viewBox="0 0 240 120" aria-hidden="true"><use href="#truck"></use></svg>
+        <h2>Large Truck</h2>
+        <p>Capacity: 20 m³</p>
+        <p>Base price: €150</p>
+        <button class="button" type="button" data-vehicle="large-truck" aria-pressed="false">Select Vehicle</button>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer"><p>&copy; MoveEasy</p></footer>
+  <script src="vehicles.js"></script>
+</body>
+</html>
+
