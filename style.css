@@ -241,3 +241,46 @@ button.button:hover {
     transition: none;
   }
 }
+
+.quote-presets {
+  min-width: 0;
+  margin: 0;
+  padding: 0.75rem 1rem 1rem;
+  border: 1px solid #d5dfe8;
+  border-radius: 0.4rem;
+  background: #f7f8fa;
+}
+
+.quote-presets legend {
+  padding: 0 0.35rem;
+  font-weight: bold;
+}
+
+.quote-presets p {
+  margin: 0 0 0.75rem;
+}
+
+.preset-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.preset-options button {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #174e75;
+  border-radius: 1rem;
+  background: #ffffff;
+  color: #174e75;
+  font: inherit;
+  cursor: pointer;
+}
+
+.preset-options button:hover {
+  background: #e5eff7;
+}
+
+.preset-options button[aria-pressed="true"] {
+  background: #174e75;
+  color: #ffffff;
+}

@@ -3,6 +3,39 @@ const quoteResult = document.querySelector("#quote-result");
 const continueBooking = document.querySelector("#continue-booking");
 const costBreakdown = document.querySelector("#cost-breakdown");
 const costChart = document.querySelector("#cost-chart");
+const presetButtons = [...document.querySelectorAll("[data-preset]")];
+
+const quotePresets = {
+  studio: { service: "apartment", rooms: 1, floors: 0, elevator: true, packing: false },
+  family: { service: "house", rooms: 4, floors: 1, elevator: false, packing: true },
+  office: { service: "office", rooms: 6, floors: 2, elevator: true, packing: true }
+};
+
+function updatePresetButtons() {
+  const fields = quoteForm.elements;
+  presetButtons.forEach((button) => {
+    const preset = quotePresets[button.dataset.preset];
+    const matches = fields.service.value === preset.service
+      && Number(fields.rooms.value) === preset.rooms
+      && Number(fields.floors.value) === preset.floors
+      && fields.elevator.checked === preset.elevator
+      && fields.packing.checked === preset.packing;
+    button.setAttribute("aria-pressed", String(matches));
+  });
+}
+
+presetButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const preset = quotePresets[button.dataset.preset];
+    const fields = quoteForm.elements;
+    fields.service.value = preset.service;
+    fields.rooms.value = preset.rooms;
+    fields.floors.value = preset.floors;
+    fields.elevator.checked = preset.elevator;
+    fields.packing.checked = preset.packing;
+    updateSummary();
+  });
+});
 
 const basePrices = {
   house: 80,
@@ -37,6 +70,7 @@ function calculateQuote() {
 }
 
 function updateSummary() {
+  updatePresetButtons();
   const quote = calculateQuote();
   continueBooking.hidden = !quote;
   costBreakdown.hidden = !quote;
