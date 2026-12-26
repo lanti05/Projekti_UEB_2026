@@ -105,8 +105,95 @@ body {
   color: #174e75;
 }
 
-.moving-service-card p {
+.moving-service-card p:not(.service-category) {
   margin: 0;
   color: #43576a;
   line-height: 1.6;
+}
+
+.services-intro {
+  margin: -0.5rem 0 1.5rem;
+  color: #43576a;
+  line-height: 1.6;
+}
+
+.moving-service-card {
+  border-top: 3px solid #8cb7cb;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.service-category {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: 1rem;
+  background: #e5eff7;
+  color: #174e75;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.quote-prompt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0 8% 2.5rem;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background: #e5eff7;
+}
+
+.quote-prompt h2 {
+  margin: 0 0 0.4rem;
+  color: #173f5a;
+}
+
+.quote-prompt p {
+  margin: 0;
+  color: #43576a;
+  line-height: 1.6;
+}
+
+.quote-link {
+  display: inline-block;
+  padding: 0.75rem 1rem;
+  border-radius: 0.4rem;
+  background: #174e75;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.quote-link:hover,
+.quote-link:focus-visible {
+  background: #173f5a;
+  text-decoration: underline;
+}
+
+@media (hover: hover) {
+  .moving-service-card:hover {
+    border-color: #447a9d;
+    box-shadow: 0 6px 18px #174e7514;
+  }
+}
+
+@media (max-width: 600px) {
+  .services-hero,
+  .services-list {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .quote-prompt {
+    margin-left: 5%;
+    margin-right: 5%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moving-service-card {
+    transition: none;
+  }
 }
