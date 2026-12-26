@@ -3,6 +3,47 @@ const vehicleStatus = document.querySelector("#vehicle-status");
 const vehicleCards = [...document.querySelectorAll(".vehicle-card")];
 const recommendButton = document.querySelector("#recommend-vehicle");
 const recommendationResult = document.querySelector("#recommendation-result");
+const loadVolume = document.querySelector("#load-volume");
+const loadVolumeValue = document.querySelector("#load-volume-value");
+
+function calculateLoadFit(capacity, volume) {
+  const remaining = capacity - volume;
+  return {
+    fill: Math.min(volume / capacity, 1) * 100,
+    overloaded: remaining < 0,
+    message: remaining < 0
+      ? "Exceeds capacity by " + Math.abs(remaining) + " m³"
+      : remaining + " m³ space remaining"
+  };
+}
+
+const loadIndicators = vehicleCards.map((card) => {
+  const container = document.createElement("div");
+  container.className = "load-indicator";
+  const track = document.createElement("div");
+  track.className = "load-track";
+  track.setAttribute("aria-hidden", "true");
+  const fill = document.createElement("span");
+  track.append(fill);
+  const label = document.createElement("p");
+  container.append(track, label);
+  card.insertBefore(container, card.querySelector("button"));
+  return { capacity: Number(card.dataset.capacity), container, fill, label };
+});
+
+function updateLoadPlanner() {
+  const volume = Number(loadVolume.value);
+  loadVolumeValue.textContent = volume + " m³";
+  loadIndicators.forEach(({ capacity, container, fill, label }) => {
+    const fit = calculateLoadFit(capacity, volume);
+    fill.style.width = fit.fill + "%";
+    container.classList.toggle("is-overloaded", fit.overloaded);
+    label.textContent = fit.message;
+  });
+}
+
+loadVolume.addEventListener("input", updateLoadPlanner);
+updateLoadPlanner();
 
 function findRecommendedVehicle(rooms) {
   // Demo estimate: allow 3 cubic metres per room.

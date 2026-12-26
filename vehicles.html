@@ -51,6 +51,12 @@
       <p id="recommendation-result" role="status"></p>
       <a href="quote.html">Go to Get a Quote</a>
     </section>
+    <section class="load-planner" aria-labelledby="load-planner-title">
+      <h2 id="load-planner-title">Load simulator</h2>
+      <p>Adjust the estimated load to compare how much space each vehicle has.</p>
+      <label for="load-volume">Load volume <output id="load-volume-value" for="load-volume">5 m³</output></label>
+      <input id="load-volume" type="range" min="1" max="25" value="5" step="1">
+    </section>
     <div class="vehicle-filter">
       <label for="capacity-filter">Minimum capacity</label>
       <select id="capacity-filter">

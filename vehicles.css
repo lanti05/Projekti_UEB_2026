@@ -119,3 +119,57 @@
   display: none;
 }
 
+
+.load-planner {
+  margin-top: 1rem;
+  padding: 1.25rem;
+  border: 1px solid #d5dfe8;
+  border-radius: 0.5rem;
+  background: #ffffff;
+}
+
+.load-planner h2 {
+  margin: 0;
+}
+
+.load-planner label {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 480px;
+  font-weight: bold;
+}
+
+.load-planner input {
+  display: block;
+  width: min(100%, 480px);
+  margin: 0.75rem 0 0;
+  accent-color: #174e75;
+}
+
+.load-indicator {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.load-track {
+  height: 0.6rem;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #dce6ee;
+}
+
+.load-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #287d78;
+}
+
+.load-indicator.is-overloaded .load-track span {
+  background: #b34e2b;
+}
+
+.load-indicator.is-overloaded p {
+  color: #963e21;
+}
