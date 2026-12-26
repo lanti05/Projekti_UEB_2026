@@ -87,3 +87,35 @@
 }
 
 
+
+.vehicle-recommendation {
+  padding: 1.25rem;
+  border: 1px solid #b6d1e3;
+  border-radius: 0.5rem;
+  background: #e5eff7;
+}
+
+.vehicle-recommendation h2 {
+  margin: 0;
+}
+
+.vehicle-recommendation button {
+  font: inherit;
+  cursor: pointer;
+}
+
+#recommendation-result:empty { margin: 0; }
+
+.recommendation-badge {
+  padding: 0.25rem 0.6rem;
+  border-radius: 1rem;
+  background: #d9eee8;
+  color: #185846;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.recommendation-badge[hidden] {
+  display: none;
+}
+
