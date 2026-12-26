@@ -197,3 +197,53 @@ body {
     transition: none;
   }
 }
+
+.moving-service-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+}
+
+.service-illustration {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.service-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.5rem;
+}
+
+.service-card-content h4 {
+  margin: 1.25rem 0 0.5rem;
+  color: #173f5a;
+}
+
+.included-list {
+  margin: 0 0 1.25rem;
+  padding-left: 1.2rem;
+  color: #43576a;
+  line-height: 1.7;
+}
+
+.service-quote-link {
+  display: inline-block;
+  margin-top: auto;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #174e75;
+  border-radius: 0.4rem;
+  color: #174e75;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.service-quote-link:hover,
+.service-quote-link:focus-visible {
+  background: #174e75;
+  color: #ffffff;
+}
