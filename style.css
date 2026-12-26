@@ -200,3 +200,44 @@ button.button:hover {
   margin: 0;
   font-weight: bold;
 }
+
+.cost-base { --cost-color: #174e75; }
+.cost-rooms { --cost-color: #287d78; }
+.cost-distance { --cost-color: #a85c20; }
+.cost-floors { --cost-color: #7353a2; }
+.cost-packing { --cost-color: #a34469; }
+
+.cost-chart {
+  display: flex;
+  height: 1rem;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #e5eff7;
+}
+
+.cost-chart[hidden] {
+  display: none;
+}
+
+.cost-chart span {
+  flex: 0 0 auto;
+  width: 0;
+  background: var(--cost-color);
+  transition: width 0.25s ease;
+}
+
+.cost-breakdown dt::before {
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  background: var(--cost-color);
+  content: "";
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cost-chart span {
+    transition: none;
+  }
+}

@@ -2,6 +2,7 @@
 const quoteResult = document.querySelector("#quote-result");
 const continueBooking = document.querySelector("#continue-booking");
 const costBreakdown = document.querySelector("#cost-breakdown");
+const costChart = document.querySelector("#cost-chart");
 
 const basePrices = {
   house: 80,
@@ -39,9 +40,14 @@ function updateSummary() {
   const quote = calculateQuote();
   continueBooking.hidden = !quote;
   costBreakdown.hidden = !quote;
+  costChart.hidden = !quote;
   if (quote) {
     Object.entries(quote.costs).forEach(([name, amount]) => {
       document.querySelector("#cost-" + name).textContent = "€" + amount.toFixed(2);
+    });
+    costChart.querySelectorAll("[data-cost]").forEach((segment) => {
+      const amount = quote.costs[segment.dataset.cost];
+      segment.style.width = (amount / quote.total) * 100 + "%";
     });
   }
   quoteResult.textContent = quote
