@@ -97,3 +97,7 @@ body {
   border-radius: 0.4rem;
   font: inherit;
 }
+.error {
+  color: #b3261e;
+  font-size: 0.9rem;
+}

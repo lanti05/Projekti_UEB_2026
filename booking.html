@@ -23,7 +23,7 @@
                       <main>
                         <section class="booking" aria-labelledby="booking-title">
                             <h1 id="booking-title">Book a Move</h1>
-                            <form id="booking-form">
+                            <form id="booking-form" novalidate>
                                 <label for="name">Full name</label>
                                 <input type="text" id="name" required>
 
@@ -37,12 +37,17 @@
                                 <input type="date" id="date" required>
 
                                 <label for="time">Time</label>
-                                <input type="time" id="time" required> 
+                                <input type="time" id="time" required>
+
+                                <button type="submit" class="button">Confirm Booking</button>
+                                <p id="form-message" role="status"></p>
                             </form>
                         </section>
                     </main>
                     <footer class="site-footer">
                         <p>&copy; MoveEasy</p>
                     </footer>
+                    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+                    <script src="booking.js"></script>
                 </body>
                 </html>
