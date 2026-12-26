@@ -82,3 +82,18 @@ body {
 .site-footer {
   padding: 1rem 5%;
 }
+.booking {
+  max-width: 40rem;
+  padding: 2rem 5%;
+}
+#booking-form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+#booking-form input{
+  padding: 0.6rem;
+  border: 1px solid #b8c4ce;
+  border-radius: 0.4rem;
+  font: inherit;
+}
