@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore home, office, furniture transport and packing services from MoveEasy.">
+  <title>Our Services | MoveEasy</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="services.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="services-map.js"></script>
+  <script defer src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script defer src="interactions.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="brand" href="index.html">MoveEasy</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" aria-current="page">Our Services</a></li>
+        <li><a href="quote.html">Get a Quote</a></li>
+        <li><a href="vehicles.html">Vehicles</a></li>
+        <li><a href="booking.html">Book a Move</a></li>
+        <li><a href="bookings.html">My Bookings</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="services-hero" aria-labelledby="services-title">
+      <p class="section-label">What we offer</p>
+      <h1 id="services-title">Our Services</h1>
+      <h2>Moving Services for Every Need</h2>
+      <p>Whether you're relocating your home, moving your office, or transporting a single piece of furniture, MoveEasy offers moving solutions tailored to your needs. From packing and loading to transportation and unloading, we help make every stage of your move easier to manage.</p>
+      <p>Explore our services below to find the right option for your move in Prishtina.</p>
+    </section>
+
+    <section class="services-list" aria-labelledby="moving-services-title">
+      <h2 id="moving-services-title">Moving Services</h2>
+      <p class="services-intro">Find the option that fits your move.</p>
+      <div class="moving-services-grid">
+        <article class="moving-service-card">
+          <img class="service-illustration" src="assets/service-house-moving.svg" alt="" width="320" height="155">
+          <div class="service-card-content">
+            <p class="service-category">Residential</p>
+            <h3>House Moving</h3>
+            <p>Move your furniture and personal belongings to your new home.</p>
+            <h4>What's Included</h4>
+            <ul class="included-list">
+              <li>Furniture loading</li>
+              <li>Transport to your new home</li>
+              <li>Unloading at the destination</li>
+            </ul>
+            <a class="service-quote-link" href="quote.html?service=house-moving" aria-label="Get a quote for House Moving">Get a Quote</a>
+          </div>
+        </article>
+        <article class="moving-service-card">
+          <img class="service-illustration" src="assets/service-office-moving.svg" alt="" width="320" height="155">
+          <div class="service-card-content">
+            <p class="service-category">Commercial</p>
+            <h3>Office Moving</h3>
+            <p>Arrange transport for desks, equipment and office supplies.</p>
+            <h4>What's Included</h4>
+            <ul class="included-list">
+              <li>Office furniture loading</li>
+              <li>Equipment transport</li>
+              <li>Unloading at the new office</li>
+            </ul>
+            <a class="service-quote-link" href="quote.html?service=office-moving" aria-label="Get a quote for Office Moving">Get a Quote</a>
+          </div>
+        </article>
+        <article class="moving-service-card">
+          <img class="service-illustration" src="assets/service-apartment-moving.svg" alt="" width="320" height="155">
+          <div class="service-card-content">
+            <p class="service-category">Residential</p>
+            <h3>Apartment Moving</h3>
+            <p>Plan a move between apartments, including items that need to be carried between floors.</p>
+            <h4>What's Included</h4>
+            <ul class="included-list">
+              <li>Apartment furniture loading</li>
+              <li>Carrying items between floors</li>
+              <li>Transport and unloading</li>
+            </ul>
+            <a class="service-quote-link" href="quote.html?service=apartment-moving" aria-label="Get a quote for Apartment Moving">Get a Quote</a>
+          </div>
+        </article>
+        <article class="moving-service-card">
+          <img class="service-illustration" src="assets/service-furniture-transport.svg" alt="" width="320" height="155">
+          <div class="service-card-content">
+            <p class="service-category">Transport</p>
+            <h3>Furniture Transport</h3>
+            <p>Move individual pieces such as sofas, tables and wardrobes.</p>
+            <h4>What's Included</h4>
+            <ul class="included-list">
+              <li>Furniture loading</li>
+              <li>Transport of individual items</li>
+              <li>Unloading at the destination</li>
+            </ul>
+            <a class="service-quote-link" href="quote.html?service=furniture-transport" aria-label="Get a quote for Furniture Transport">Get a Quote</a>
+          </div>
+        </article>
+        <article class="moving-service-card">
+          <img class="service-illustration" src="assets/service-packing-service.svg" alt="" width="320" height="155">
+          <div class="service-card-content">
+            <p class="service-category">Extra service</p>
+            <h3>Packing Service</h3>
+            <p>Prepare belongings for transport with boxes and protective packing.</p>
+            <h4>What's Included</h4>
+            <ul class="included-list">
+              <li>Packing materials</li>
+              <li>Protection for fragile items</li>
+              <li>Boxing belongings for transport</li>
+            </ul>
+            <a class="service-quote-link" href="quote.html?service=packing-service" aria-label="Get a quote for Packing Service">Get a Quote</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="service-comparison" aria-labelledby="comparison-title">
+      <h2 id="comparison-title">Service Comparison</h2>
+      <p>Compare what is included with each moving service. Packing can be added to a move.</p>
+      <div class="comparison-scroll" role="region" aria-label="Service comparison table" tabindex="0">
+        <table>
+          <caption>MoveEasy service features</caption>
+          <thead>
+            <tr>
+              <th scope="col">Service</th>
+              <th scope="col">Loading</th>
+              <th scope="col">Transport</th>
+              <th scope="col">Packing</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">House Moving</th>
+              <td>Included</td>
+              <td>Included</td>
+              <td>Optional</td>
+            </tr>
+            <tr>
+              <th scope="row">Office Moving</th>
+              <td>Included</td>
+              <td>Included</td>
+              <td>Optional</td>
+            </tr>
+            <tr>
+              <th scope="row">Apartment Moving</th>
+              <td>Included</td>
+              <td>Included</td>
+              <td>Optional</td>
+            </tr>
+            <tr>
+              <th scope="row">Furniture Transport</th>
+              <td>Included</td>
+              <td>Included</td>
+              <td>Optional</td>
+            </tr>
+            <tr>
+              <th scope="row">Packing Service</th>
+              <td>Not included</td>
+              <td>Not included</td>
+              <td>Included</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="service-map-section" aria-labelledby="service-map-title">
+      <div class="service-map-copy">
+        <p class="section-label">Where we move</p>
+        <h2 id="service-map-title">Service Area</h2>
+        <p>MoveEasy plans moves in Prishtina. Explore the city map, then enter your pickup and destination when booking.</p>
+        <a class="quote-link" href="booking.html">Book a Move</a>
+      </div>
+      <div class="service-map-panel">
+        <div id="service-map" aria-label="Map of the Prishtina service area"></div>
+        <p id="map-status" class="map-status" role="status">The interactive map requires an internet connection.</p>
+        <a class="map-external-link" href="https://www.openstreetmap.org/?mlat=42.6629&amp;mlon=21.1655#map=13/42.6629/21.1655">Open Prishtina in OpenStreetMap</a>
+      </div>
+    </section>
+    <section class="quote-prompt" aria-labelledby="quote-prompt-title">
+      <div>
+        <h2 id="quote-prompt-title">Planning a move?</h2>
+        <p>Continue to the quote page to estimate your moving cost.</p>
+      </div>
+      <a class="quote-link" href="quote.html">Get a Quote</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; MoveEasy</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 210">
+  <!-- backdrop -->
+  <path d="M24 130C8 80 52 24 117 25c70-8 124 30 122 91-2 52-45 76-115 75-50 0-84-19-100-61z" fill="#e1eef2"/>
+  <path d="M31 181q95-12 198 0" fill="none" stroke="#abc5ce" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- right arm: sleeve goes behind the box, forearm wraps around its side -->
+  <path d="M126 93L145 103" fill="none" stroke="#6f9a8e" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- legs -->
+  <path d="M106 126l-10 24-6 18" fill="none" stroke="#355d72" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120 126l10 23 7 19" fill="none" stroke="#355d72" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- shoes -->
+  <path d="M80 170q0-5 5-5h9q5 0 7 4l2 4q1 4-3 4H84q-4 0-4-4z" fill="#263e4e"/>
+  <path d="M126 170q0-5 5-5h9q5 0 7 4l2 4q1 4-3 4h-16q-4 0-4-4z" fill="#263e4e"/>
+
+  <!-- neck -->
+  <rect x="106.5" y="66" width="11" height="18" fill="#c98a63"/>
+
+  <!-- torso -->
+  <path d="M94 88q0-8 11-10h14q11 2 11 10l3 34q0 6-6 6h-30q-6 0-6-6z" fill="#6f9a8e"/>
+  <path d="M94 123q18 4 36 0" fill="none" stroke="#58837a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M104 79q8 7 16 0" fill="none" stroke="#58837a" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- head -->
+  <circle cx="95.5" cy="57" r="4" fill="#e2a57d"/>
+  <path d="M95.5 55v4" fill="none" stroke="#c98a63" stroke-width="1.5" stroke-linecap="round"/>
+  <ellipse cx="112" cy="54" rx="17" ry="19" fill="#e2a57d"/>
+  <circle cx="107" cy="63.5" r="3" fill="#d98f6c" opacity=".55"/>
+  <path d="M95.5 59C92.5 39 103 33 113.5 33 125.5 33 131 41.5 129 56c-1-6-4.5-9.5-10.5-11.5-7 4-16 3.5-20 7.5-1.5 2-2.5 4-3 7z" fill="#2f3d47"/>
+  <circle cx="115" cy="56.5" r="1.8" fill="#2c3a44"/>
+  <circle cx="123" cy="56.5" r="1.8" fill="#2c3a44"/>
+  <path d="M116.5 64.5q4 3.4 8 0" fill="none" stroke="#9b5e48" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- left arm: sleeve and forearm tuck behind the box -->
+  <path d="M98 93L82 111" fill="none" stroke="#6f9a8e" stroke-width="12" stroke-linecap="round"/>
+  <path d="M82 111L95 119" fill="none" stroke="#e2a57d" stroke-width="8.5" stroke-linecap="round"/>
+
+  <!-- box held in front of the body -->
+  <path d="M92 98l12-11h44l-12 11z" fill="#f2d29e"/>
+  <path d="M136 98l12-11v36l-12 11z" fill="#c48f55"/>
+  <rect x="92" y="98" width="44" height="36" fill="#e3b475"/>
+  <path d="M110.5 98l12-11h7l-12 11z" fill="#f8e6c4"/>
+  <rect x="110.5" y="98" width="7" height="36" fill="#f8e6c4"/>
+  <path d="M92 98h44v36H92zM136 98l12-11v36l-12 11zM92 98l12-11h44l-12 11z" fill="none" stroke="#b8824b" stroke-width="1.2" stroke-linejoin="round"/>
+
+  <!-- right forearm wraps around the box to the front -->
+  <path d="M145 103L131 118.5" fill="none" stroke="#e2a57d" stroke-width="8.5" stroke-linecap="round"/>
+
+  <!-- hands -->
+  <path d="M97 114.5l1.5-5" fill="none" stroke="#e2a57d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="96" cy="119" r="6.3" fill="#e2a57d"/>
+  <path d="M131 114l2-4.5" fill="none" stroke="#e2a57d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="131" cy="118.5" r="6.3" fill="#e2a57d"/>
+</svg>
