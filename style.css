@@ -83,3 +83,763 @@ body {
   padding: 1rem 5%;
 }
 
+.about-section,
+.benefits-section {
+  padding: 3rem 5%;
+}
+
+.about-section {
+  background: #ffffff;
+}
+
+.about-content {
+  max-width: 720px;
+}
+
+.section-label {
+  margin: 0 0 0.5rem;
+  color: #174e75;
+  font-weight: bold;
+}
+
+.about-section h2,
+.benefits-section h2 {
+  margin: 0 0 1rem;
+}
+
+.about-content p:not(.section-label),
+.benefit-card p {
+  line-height: 1.6;
+  color: #43576a;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 1rem;
+}
+
+.benefit-card {
+  padding: 1.25rem;
+  border: 1px solid #d6e1e9;
+  border-radius: 0.75rem;
+  background: #ffffff;
+}
+
+.benefit-card h3 {
+  margin: 0;
+  color: #174e75;
+}
+
+.benefit-card p {
+  margin: 0.5rem 0 0;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2rem;
+  padding: 3rem 8%;
+  background: linear-gradient(120deg, #e5eff7, #f4f8fa);
+}
+
+.hero h1 {
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  line-height: 1.08;
+  color: #173f5a;
+  margin-bottom: 1rem;
+}
+
+.hero-copy > p {
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: #43576a;
+  margin-bottom: 1.5rem;
+}
+
+.hero-illustration,
+.section-illustration {
+  display: block;
+  width: clamp(130px, 19vw, 220px);
+  height: auto;
+  justify-self: center;
+}
+
+.about-section {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.benefits-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.benefits-heading .section-illustration {
+  width: clamp(110px, 13vw, 150px);
+}
+
+.benefit-icon {
+  display: block;
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  background: #e5eff7;
+  color: #174e75;
+}
+
+.hero-illustration,
+.section-illustration,
+.benefit-card {
+  transition: transform 240ms ease, box-shadow 240ms ease;
+}
+
+@media (hover: hover) {
+  .hero-illustration:hover,
+  .section-illustration:hover {
+    transform: translateY(-3px);
+  }
+
+  .benefit-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #174e7514;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 2.5rem 5%;
+    gap: 1rem;
+  }
+
+  .hero-illustration {
+    width: 150px;
+  }
+
+  .about-section {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-illustration,
+  .section-illustration,
+  .benefit-card {
+    transition: none;
+    transform: none;
+  }
+}
+
+.benefits-intro {
+  max-width: 720px;
+  margin: 0 0 1.5rem;
+  color: #43576a;
+  line-height: 1.6;
+}
+
+.how-it-works {
+  padding: 3rem 5%;
+  background: #ffffff;
+}
+
+.how-it-works h2 {
+  margin: 0 0 0.5rem;
+  color: #173f5a;
+}
+
+.process-intro,
+.process-step p {
+  color: #43576a;
+  line-height: 1.6;
+}
+
+.process-intro {
+  margin: 0 0 2rem;
+}
+
+.process-steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.process-steps::before {
+  content: "";
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  right: 22px;
+  height: 2px;
+  background: #c5dce8;
+}
+
+.process-step {
+  position: relative;
+}
+
+.step-number {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  background: #174e75;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.process-step h3 {
+  margin: 1rem 0 0.5rem;
+  color: #173f5a;
+}
+
+.process-step p {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .process-steps {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .process-steps::before {
+    top: 22px;
+    bottom: 22px;
+    left: 22px;
+    right: auto;
+    width: 2px;
+    height: auto;
+  }
+
+  .process-step {
+    min-height: 46px;
+    padding-left: 60px;
+  }
+
+  .step-number {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  .process-step h3 {
+    margin-top: 0;
+  }
+}
+
+.faq-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+  gap: 3rem;
+  padding: 3rem 5%;
+  background: #f1f6f9;
+}
+
+.faq-heading h2 {
+  margin: 0 0 0.75rem;
+  color: #173f5a;
+}
+
+.faq-heading > p:not(.section-label),
+.faq-list details p {
+  color: #43576a;
+  line-height: 1.6;
+}
+
+.faq-list {
+  border-top: 1px solid #bfd2de;
+}
+
+.faq-list details {
+  border-bottom: 1px solid #bfd2de;
+}
+
+.faq-list summary {
+  position: relative;
+  padding: 1rem 2.5rem 1rem 0;
+  color: #173f5a;
+  font-weight: bold;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary::after {
+  content: "+";
+  position: absolute;
+  right: 0.5rem;
+  color: #174e75;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.faq-list details[open] summary::after {
+  content: "−";
+}
+
+.faq-list summary:focus-visible {
+  outline: 2px solid #174e75;
+  outline-offset: 3px;
+}
+
+.faq-list details p {
+  margin: 0 2rem 1rem 0;
+}
+
+@media (max-width: 760px) {
+  .faq-section {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+.service-area {
+  padding: 3rem 5%;
+  background: #e5eff7;
+}
+
+.service-area h2 {
+  margin: 0 0 0.75rem;
+  color: #173f5a;
+}
+
+.service-area p:not(.section-label) {
+  max-width: 720px;
+  color: #43576a;
+  line-height: 1.6;
+}
+
+.area-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+  margin: 1.25rem 0;
+  padding: 0;
+  list-style: none;
+  color: #174e75;
+  font-weight: bold;
+}
+
+.area-list li::before {
+  content: "•";
+  margin-right: 0.4rem;
+}
+
+.home-footer {
+  padding: 2.5rem 5% 1rem;
+  background: #173f5a;
+  color: #ffffff;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 2rem;
+}
+
+.footer-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.home-footer h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.home-footer p,
+.home-footer address {
+  line-height: 1.6;
+}
+
+.home-footer a {
+  color: #ffffff;
+}
+
+.home-footer a:hover,
+.home-footer a:focus-visible {
+  text-decoration: underline;
+}
+
+.home-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-footer li + li {
+  margin-top: 0.4rem;
+}
+
+.home-footer address {
+  font-style: normal;
+}
+
+.home-footer address p {
+  margin: 0.3rem 0;
+}
+
+.footer-note {
+  color: #c5dce8;
+  font-size: 0.85rem;
+}
+
+.footer-bottom {
+  margin: 2rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid #44718b;
+  color: #d5e6ef;
+  font-size: 0.9rem;
+}
+
+@keyframes heading-fade-in {
+  from {
+    opacity: 0.65;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero h1 {
+  animation: heading-fade-in 600ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero h1 {
+    animation: none;
+  }
+}
+
+/* MoveEasy colors */
+:root {
+  --ink: #153b50;
+  --teal: #087b78;
+  --teal-dark: #075b59;
+  --coral: #f5a66f;
+  --lavender: #eee6ff;
+  --mint: #dcf5ed;
+  --text: #354b5b;
+}
+
+body {
+  color: var(--ink);
+  background: #f5f8fc;
+}
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 3px solid #7fd8c4;
+}
+
+.brand,
+.section-label {
+  color: var(--teal-dark);
+}
+
+.nav-links a {
+  color: var(--ink);
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible,
+.nav-links a[aria-current="page"] {
+  color: var(--teal);
+  text-decoration-color: var(--coral);
+  text-underline-offset: 0.3em;
+}
+
+.hero {
+  background: radial-gradient(ellipse at 88% 20%, #d6c8ff 0%, transparent 40%),
+              linear-gradient(120deg, #d9f5e9, #e2f0ff 58%, #eee6ff);
+}
+
+.hero h1,
+.about-section h2,
+.benefits-section h2,
+.how-it-works h2,
+.faq-heading h2,
+.service-area h2 {
+  color: var(--ink);
+}
+
+.hero h1 {
+  text-shadow: 0 2px 0 #ffffffa8;
+}
+
+.button {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #ffffff;
+}
+
+.button-secondary {
+  background: #ffffffb8;
+  color: var(--teal-dark);
+}
+
+.button:hover,
+.button:focus-visible {
+  background: var(--teal-dark);
+  border-color: var(--teal-dark);
+  color: #ffffff;
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #a34b18;
+  outline-offset: 3px;
+}
+
+.about-section {
+  background: #fff8ed;
+}
+
+.benefits-section {
+  background: linear-gradient(150deg, #f1ebff, #f8f5ff 70%);
+}
+
+.benefit-card {
+  border-color: #d8c9f3;
+  border-top: 4px solid #8d6bc7;
+  background: #ffffff;
+}
+
+.benefit-card:nth-child(2) {
+  border-top-color: #e89054;
+}
+
+.benefit-card:nth-child(3) {
+  border-top-color: #29a68b;
+}
+
+.benefit-card:nth-child(4) {
+  border-top-color: #4e91d0;
+}
+
+.benefit-card h3,
+.process-step h3 {
+  color: var(--teal-dark);
+}
+
+.benefit-icon {
+  background: var(--mint);
+  color: var(--teal-dark);
+}
+
+.benefit-card:nth-child(2) .benefit-icon {
+  background: #ffe8d5;
+  color: #8a4217;
+}
+
+.benefit-card:nth-child(3) .benefit-icon {
+  background: var(--lavender);
+  color: #59378e;
+}
+
+.benefit-card:nth-child(4) .benefit-icon {
+  background: #dfedff;
+  color: #245b91;
+}
+
+.how-it-works {
+  background: #ffffff;
+}
+
+.step-number {
+  background: var(--teal);
+}
+
+.process-steps::before {
+  background: linear-gradient(#86d8c6, #b7a1ed);
+}
+
+.faq-section {
+  background: #e7f5f2;
+}
+
+.faq-list,
+.faq-list details {
+  border-color: #acd7ce;
+}
+
+.faq-list summary::after {
+  color: var(--teal);
+}
+
+.service-area {
+  background: linear-gradient(110deg, #ffe7d3, #fff4e9);
+}
+
+.home-footer {
+  background: linear-gradient(120deg, #123a4c, #075b59);
+}
+
+.footer-bottom {
+  border-color: #5d9695;
+}
+
+.nav-toggle,
+.back-to-top[hidden] {
+  display: none;
+}
+
+.nav-toggle,
+.filter-reset,
+.back-to-top {
+  border: 1px solid #087b78;
+  border-radius: 0.6rem;
+  background: #087b78;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nav-toggle,
+.filter-reset {
+  padding: 0.65rem 1rem;
+}
+
+.back-to-top {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1000;
+  padding: 0.65rem 0.9rem;
+  box-shadow: 0 4px 16px #153b5033;
+}
+
+.nav-toggle:hover,
+.filter-reset:hover,
+.back-to-top:hover {
+  background: #075b59;
+}
+
+@media (max-width: 760px) {
+  .nav-enhanced .nav-toggle {
+    display: inline-block;
+  }
+
+  .nav-enhanced .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.75rem 0;
+  }
+
+  .nav-enhanced.menu-open .nav-links {
+    display: flex;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .back-to-top {
+    scroll-behavior: auto;
+  }
+}
+
+.faq-toggle {
+  margin: 0.75rem 0;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid #087b78;
+  border-radius: 0.5rem;
+  background: #ffffff;
+  color: #075b59;
+  font: inherit;
+  cursor: pointer;
+}
+
+.faq-toggle:hover,
+.faq-toggle:focus-visible {
+  background: #dcf5ed;
+}
+
+.faq-list details[open] summary {
+  color: #075b59;
+}
+
+.benefit-card:focus-within {
+  box-shadow: 0 0 0 3px #7fd8c4;
+}
+
+/* Blue palette */
+:root {
+  --ink: #102a52;
+  --teal: #175bc2;
+  --teal-dark: #123e87;
+  --mint: #dceaff;
+}
+
+.site-header {
+  border-bottom-color: #3376df;
+}
+
+.hero {
+  background: radial-gradient(ellipse at 85% 15%, #8ebcff, transparent 42%),
+              linear-gradient(120deg, #d7e8ff, #b9d5ff 65%, #d5ddff);
+}
+
+.about-section {
+  background: #eef5ff;
+}
+
+.benefits-section {
+  background: linear-gradient(145deg, #dce8ff, #edf2ff);
+}
+
+.benefit-card {
+  border-color: #a6c4f3;
+  border-top-color: #2467cf;
+}
+
+.benefit-card:nth-child(2) { border-top-color: #173e91; }
+.benefit-card:nth-child(3) { border-top-color: #528bff; }
+.benefit-card:nth-child(4) { border-top-color: #2354ad; }
+
+.benefit-card .benefit-icon {
+  background: #dceaff;
+  color: #123e87;
+}
+
+.faq-section {
+  background: #dceaff;
+}
+
+.service-area {
+  background: linear-gradient(110deg, #b9d5ff, #e2edff);
+}
+
+.home-footer {
+  background: linear-gradient(120deg, #102a52, #123e87);
+}
+
+.nav-toggle,
+.filter-reset,
+.back-to-top {
+  background: #175bc2;
+  border-color: #175bc2;
+}
