@@ -115,3 +115,7 @@ vehicleCards.forEach((card) => {
 });
 
 showSelection(localStorage.getItem("moveEasyVehicle"));
+
+if (new URLSearchParams(window.location.search).get("recommend") === "1") {
+  recommendButton.click();
+}

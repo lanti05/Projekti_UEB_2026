@@ -314,3 +314,17 @@ button.button:hover {
 #draft-status:empty {
   margin: 0;
 }
+
+.quote-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.quote-actions [hidden] {
+  display: none;
+}
+
+#quote-navigation-status:empty {
+  margin: 0;
+}

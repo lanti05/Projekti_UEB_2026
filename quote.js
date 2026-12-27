@@ -1,6 +1,8 @@
 ﻿const quoteForm = document.querySelector("#quote-form");
 const quoteResult = document.querySelector("#quote-result");
 const continueBooking = document.querySelector("#continue-booking");
+const compareVehicles = document.querySelector("#compare-vehicles");
+const navigationStatus = document.querySelector("#quote-navigation-status");
 const costBreakdown = document.querySelector("#cost-breakdown");
 const costChart = document.querySelector("#cost-chart");
 const presetButtons = [...document.querySelectorAll("[data-preset]")];
@@ -115,6 +117,7 @@ function updateSummary() {
   updatePresetButtons();
   const quote = calculateQuote();
   continueBooking.hidden = !quote;
+  compareVehicles.hidden = !quote;
   costBreakdown.hidden = !quote;
   costChart.hidden = !quote;
   if (quote) {
@@ -139,11 +142,22 @@ quoteForm.addEventListener("submit", (event) => {
   updateSummary();
 });
 
-continueBooking.addEventListener("click", () => {
-  const quote = calculateQuote();
-  if (quote) {
-    localStorage.setItem("moveEasyQuote", JSON.stringify(quote));
-  }
+[continueBooking, compareVehicles].forEach((link) => {
+  link.addEventListener("click", (event) => {
+    const quote = calculateQuote();
+    if (!quote) {
+      event.preventDefault();
+      return;
+    }
+    try {
+      localStorage.setItem("moveEasyQuote", JSON.stringify(quote));
+      navigationStatus.textContent = "";
+    } catch {
+      event.preventDefault();
+      navigationStatus.textContent = "Could not save the quote in this browser.";
+    }
+  });
 });
 
 updateSummary();
+
