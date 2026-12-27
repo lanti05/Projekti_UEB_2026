@@ -328,3 +328,9 @@ button.button:hover {
 #quote-navigation-status:empty {
   margin: 0;
 }
+
+.quote-errors {
+  margin: 0;
+  color: #963e21;
+  font-weight: bold;
+}

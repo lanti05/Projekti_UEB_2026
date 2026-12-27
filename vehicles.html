@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -23,25 +23,7 @@
     </nav>
   </header>
 
-  <svg xmlns="http://www.w3.org/2000/svg" class="vehicle-symbols" aria-hidden="true">
-    <symbol id="van" viewBox="0 0 240 120">
-      <path d="M18 86V40Q18 30 30 30H151Q164 30 174 43L192 64H211Q222 64 222 76V91H18Z" fill="currentColor"/>
-      <path d="M144 39H155Q163 39 170 49L180 62H144Z" fill="#dbeaf4"/>
-      <path d="M33 45H126M33 54H126" stroke="#ffffff" stroke-opacity=".45" stroke-width="3"/>
-      <circle cx="57" cy="91" r="16" fill="#263746"/><circle cx="57" cy="91" r="7" fill="#b9c9d5"/>
-      <circle cx="188" cy="91" r="16" fill="#263746"/><circle cx="188" cy="91" r="7" fill="#b9c9d5"/>
-    </symbol>
-    <symbol id="truck" viewBox="0 0 240 120">
-      <rect x="12" y="19" width="140" height="68" rx="4" fill="currentColor"/>
-      <path d="M156 43H185L205 63H220Q228 63 228 74V91H156Z" fill="currentColor"/>
-      <path d="M164 49H182L196 63H164Z" fill="#dbeaf4"/>
-      <path d="M24 34H139M24 44H139" stroke="#ffffff" stroke-opacity=".45" stroke-width="3"/>
-      <circle cx="51" cy="91" r="16" fill="#263746"/><circle cx="51" cy="91" r="7" fill="#b9c9d5"/>
-      <circle cx="190" cy="91" r="16" fill="#263746"/><circle cx="190" cy="91" r="7" fill="#b9c9d5"/>
-    </symbol>
-  </svg>
-
-  <main class="vehicles-page">
+<main class="vehicles-page">
     <h1>Vehicle Selection</h1>
     <p>Compare our vehicles and choose one that fits your move.</p>
     <section class="vehicle-recommendation" aria-labelledby="recommendation-title">
@@ -70,7 +52,7 @@
     <p id="vehicle-status" role="status">Choose a vehicle to save your selection.</p>
     <section class="vehicle-grid" aria-label="Available vehicles">
       <article class="vehicle-card" data-capacity="3">
-        <svg class="vehicle-image" viewBox="0 0 240 120" aria-hidden="true"><use href="#van"></use></svg>
+        <img class="vehicle-image" src="assets/small-van.jpg" alt="Fiat Doblò cargo van" loading="lazy" width="960" height="720">
         <h2>Small Van</h2>
         <span class="recommendation-badge" hidden>Recommended</span>
         <p>Capacity: 3 m³</p>
@@ -78,7 +60,7 @@
         <button class="button" type="button" data-vehicle="small-van" aria-pressed="false">Select Vehicle</button>
       </article>
       <article class="vehicle-card" data-capacity="6">
-        <svg class="vehicle-image" viewBox="0 0 240 120" aria-hidden="true"><use href="#van"></use></svg>
+        <img class="vehicle-image" src="assets/medium-van.jpg" alt="Mercedes-Benz Sprinter cargo van" loading="lazy" width="960" height="720">
         <h2>Medium Van</h2>
         <span class="recommendation-badge" hidden>Recommended</span>
         <p>Capacity: 6 m³</p>
@@ -86,7 +68,7 @@
         <button class="button" type="button" data-vehicle="medium-van" aria-pressed="false">Select Vehicle</button>
       </article>
       <article class="vehicle-card" data-capacity="12">
-        <svg class="vehicle-image" viewBox="0 0 240 120" aria-hidden="true"><use href="#truck"></use></svg>
+        <img class="vehicle-image" src="assets/small-truck.jpg" alt="Fuso Canter box truck" loading="lazy" width="960" height="720">
         <h2>Small Truck</h2>
         <span class="recommendation-badge" hidden>Recommended</span>
         <p>Capacity: 12 m³</p>
@@ -94,7 +76,7 @@
         <button class="button" type="button" data-vehicle="small-truck" aria-pressed="false">Select Vehicle</button>
       </article>
       <article class="vehicle-card" data-capacity="20">
-        <svg class="vehicle-image" viewBox="0 0 240 120" aria-hidden="true"><use href="#truck"></use></svg>
+        <img class="vehicle-image" src="assets/large-truck.jpg" alt="U-Haul moving truck" loading="lazy" width="960" height="720">
         <h2>Large Truck</h2>
         <span class="recommendation-badge" hidden>Recommended</span>
         <p>Capacity: 20 m³</p>
@@ -102,6 +84,32 @@
         <button class="button" type="button" data-vehicle="large-truck" aria-pressed="false">Select Vehicle</button>
       </article>
     </section>
+
+    <details class="fleet-details">
+      <summary>Compare vehicle prices and capacities</summary>
+      <div class="table-scroll">
+        <table>
+          <caption>MoveEasy demo fleet</caption>
+          <thead><tr><th scope="col">Vehicle</th><th scope="col">Capacity</th><th scope="col">Base price</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Small Van</th><td>3 m³</td><td>€40</td></tr>
+            <tr><th scope="row">Medium Van</th><td>6 m³</td><td>€65</td></tr>
+            <tr><th scope="row">Small Truck</th><td>12 m³</td><td>€100</td></tr>
+            <tr><th scope="row">Large Truck</th><td>20 m³</td><td>€150</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <details class="photo-credits">
+      <summary>Photo credits</summary>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Fiat_Dobl%C3%B2_Cargo.jpg">Fiat Doblò Cargo</a> by Corvettec6r, public domain.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Sprinter_MFS.jpg">Mercedes-Benz Sprinter</a> by Bull-Doser, public domain.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2013_Fuso_Canter_FE160_Box_Truck_in_Natural_White,_front_right,_2025-05-17.jpg">Fuso Canter</a> by Elise240SX, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:U-Haul_Moving_Truck.jpg">U-Haul Moving Truck</a> by Tony Webster, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li>
+      </ul>
+      <p>Photos from Wikimedia Commons, resized for the page. The Fuso photo remains under CC BY-SA 4.0. Images are illustrative.</p>
+    </details>
   </main>
   <footer class="site-footer"><p>&copy; MoveEasy</p></footer>
   <script src="vehicles.js"></script>

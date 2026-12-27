@@ -48,6 +48,22 @@ const basePrices = {
 
 const draftKey = "moveEasyQuoteDraft";
 const draftStatus = document.querySelector("#draft-status");
+const quoteErrors = document.querySelector("#quote-errors");
+let invalidField = null;
+
+quoteForm.addEventListener("invalid", (event) => {
+  if (!invalidField) {
+    invalidField = event.target;
+    quoteErrors.textContent = "Please complete the required fields with valid values.";
+  }
+}, true);
+
+quoteForm.addEventListener("input", () => {
+  if (invalidField && invalidField.validity.valid) {
+    invalidField = null;
+    quoteErrors.textContent = "";
+  }
+});
 
 document.querySelector("#save-draft").addEventListener("click", () => {
   const fields = quoteForm.elements;
@@ -89,7 +105,7 @@ document.querySelector("#restore-draft").addEventListener("click", () => {
 });
 
 function calculateQuote() {
-  if (!quoteForm.checkValidity()) {
+  if (quoteForm.querySelector(":invalid")) {
     return null;
   }
 
@@ -158,6 +174,11 @@ quoteForm.addEventListener("submit", (event) => {
     }
   });
 });
+
+const requestedService = new URLSearchParams(window.location.search).get("service");
+if (Object.hasOwn(basePrices, requestedService)) {
+  quoteForm.elements.service.value = requestedService;
+}
 
 updateSummary();
 
