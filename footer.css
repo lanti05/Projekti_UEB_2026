@@ -1,0 +1,79 @@
+/* Shared footer for all MoveEasy pages */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body > main {
+  flex: 1;
+}
+
+.site-footer.home-footer {
+  padding: 2.5rem 5% 1rem;
+  background: linear-gradient(120deg, #102a52, #123e87);
+  color: #fff;
+}
+
+.home-footer .footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 2rem;
+}
+
+.home-footer .footer-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.home-footer h2 {
+  margin: 0 0 0.75rem;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.home-footer p,
+.home-footer address {
+  line-height: 1.6;
+}
+
+.home-footer a {
+  color: #fff;
+}
+
+.home-footer a:hover,
+.home-footer a:focus-visible {
+  text-decoration: underline;
+}
+
+.home-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-footer li + li {
+  margin-top: 0.4rem;
+}
+
+.home-footer address {
+  font-style: normal;
+}
+
+.home-footer address p {
+  margin: 0.3rem 0;
+}
+
+.home-footer .footer-note {
+  color: #c5dce8;
+  font-size: 0.85rem;
+}
+
+.home-footer .footer-bottom {
+  margin: 2rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid #5d9695;
+  color: #d5e6ef;
+  font-size: 0.9rem;
+}
