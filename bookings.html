@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoveEasy | My Bookings</title>
+  <link rel="stylesheet" href="bookings.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="brand" href="index.html">MoveEasy</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Our Services</a></li>
+        <li><a href="quote.html">Get a Quote</a></li>
+        <li><a href="vehicles.html">Vehicles</a></li>
+        <li><a href="booking.html">Book a Move</a></li>
+        <li><a href="bookings.html" aria-current="page">My Bookings</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="booking">
+      <h1>My Bookings</h1>
+      <label for="filter">Filter by status</label>
+      <select id="filter">
+        <option>All</option>
+        <option>Confirmed</option>
+        <option>Cancelled</option>
+      </select>
+      <div id="bookings-list"></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; MoveEasy</p>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="bookings.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare MoveEasy vans and trucks by capacity and base price.">
+  <title>Vehicles | MoveEasy</title>
+  <link rel="stylesheet" href="vehicles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="brand" href="index.html">MoveEasy</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Our Services</a></li>
+        <li><a href="quote.html">Get a Quote</a></li>
+        <li><a href="vehicles.html" aria-current="page">Vehicles</a></li>
+        <li><a href="booking.html">Book a Move</a></li>
+        <li><a href="bookings.html">My Bookings</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<main class="vehicles-page">
+    <h1>Vehicle Selection</h1>
+    <p>Compare our vehicles and choose one that fits your move.</p>
+    <section class="vehicle-recommendation" aria-labelledby="recommendation-title">
+      <h2 id="recommendation-title">Find a suitable vehicle</h2>
+      <p>Get a suggestion based on the room count in your saved quote.</p>
+      <button class="button" id="recommend-vehicle" type="button">Recommend a vehicle</button>
+      <p id="recommendation-result" role="status"></p>
+      <a href="quote.html">Go to Get a Quote</a>
+    </section>
+    <section class="load-planner" aria-labelledby="load-planner-title">
+      <h2 id="load-planner-title">Load simulator</h2>
+      <p>Adjust the estimated load to compare how much space each vehicle has.</p>
+      <label for="load-volume">Load volume <output id="load-volume-value" for="load-volume">5 m³</output></label>
+      <input id="load-volume" type="range" min="1" max="25" value="5" step="1">
+    </section>
+    <div class="vehicle-filter">
+      <label for="capacity-filter">Minimum capacity</label>
+      <select id="capacity-filter">
+        <option value="0">All vehicles</option>
+        <option value="3">3 m³</option>
+        <option value="6">6 m³</option>
+        <option value="12">12 m³</option>
+        <option value="20">20 m³</option>
+      </select>
+    </div>
+    <p id="vehicle-status" role="status">Choose a vehicle to save your selection.</p>
+    <section class="vehicle-grid" aria-label="Available vehicles">
+      <article class="vehicle-card" data-capacity="3">
+        <img class="vehicle-image" src="assets/small-van.jpg" alt="Fiat Doblò cargo van" loading="lazy" width="960" height="720">
+        <h2>Small Van</h2>
+        <span class="recommendation-badge" hidden>Recommended</span>
+        <p>Capacity: 3 m³</p>
+        <p>Base price: €40</p>
+        <button class="button" type="button" data-vehicle="small-van" aria-pressed="false">Select Vehicle</button>
+      </article>
+      <article class="vehicle-card" data-capacity="6">
+        <img class="vehicle-image" src="assets/medium-van.jpg" alt="Mercedes-Benz Sprinter cargo van" loading="lazy" width="960" height="720">
+        <h2>Medium Van</h2>
+        <span class="recommendation-badge" hidden>Recommended</span>
+        <p>Capacity: 6 m³</p>
+        <p>Base price: €65</p>
+        <button class="button" type="button" data-vehicle="medium-van" aria-pressed="false">Select Vehicle</button>
+      </article>
+      <article class="vehicle-card" data-capacity="12">
+        <img class="vehicle-image" src="assets/small-truck.jpg" alt="Fuso Canter box truck" loading="lazy" width="960" height="720">
+        <h2>Small Truck</h2>
+        <span class="recommendation-badge" hidden>Recommended</span>
+        <p>Capacity: 12 m³</p>
+        <p>Base price: €100</p>
+        <button class="button" type="button" data-vehicle="small-truck" aria-pressed="false">Select Vehicle</button>
+      </article>
+      <article class="vehicle-card" data-capacity="20">
+        <img class="vehicle-image" src="assets/large-truck.jpg" alt="U-Haul moving truck" loading="lazy" width="960" height="720">
+        <h2>Large Truck</h2>
+        <span class="recommendation-badge" hidden>Recommended</span>
+        <p>Capacity: 20 m³</p>
+        <p>Base price: €150</p>
+        <button class="button" type="button" data-vehicle="large-truck" aria-pressed="false">Select Vehicle</button>
+      </article>
+    </section>
+
+    <details class="fleet-details">
+      <summary>Compare vehicle prices and capacities</summary>
+      <div class="table-scroll">
+        <table>
+          <caption>MoveEasy demo fleet</caption>
+          <thead><tr><th scope="col">Vehicle</th><th scope="col">Capacity</th><th scope="col">Base price</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Small Van</th><td>3 m³</td><td>€40</td></tr>
+            <tr><th scope="row">Medium Van</th><td>6 m³</td><td>€65</td></tr>
+            <tr><th scope="row">Small Truck</th><td>12 m³</td><td>€100</td></tr>
+            <tr><th scope="row">Large Truck</th><td>20 m³</td><td>€150</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <details class="photo-credits">
+      <summary>Photo credits</summary>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Fiat_Dobl%C3%B2_Cargo.jpg">Fiat Doblò Cargo</a> by Corvettec6r, public domain.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Sprinter_MFS.jpg">Mercedes-Benz Sprinter</a> by Bull-Doser, public domain.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2013_Fuso_Canter_FE160_Box_Truck_in_Natural_White,_front_right,_2025-05-17.jpg">Fuso Canter</a> by Elise240SX, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:U-Haul_Moving_Truck.jpg">U-Haul Moving Truck</a> by Tony Webster, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li>
+      </ul>
+      <p>Photos from Wikimedia Commons, resized for the page. The Fuso photo remains under CC BY-SA 4.0. Images are illustrative.</p>
+    </details>
+  </main>
+  <footer class="site-footer"><p>&copy; MoveEasy</p></footer>
+  <script src="vehicles.js"></script>
+</body>
+</html>
+
