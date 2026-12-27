@@ -39,6 +39,28 @@
                                 <label for="time">Time</label>
                                 <input type="time" id="time" required>
 
+                                <label for="pickup">Pickup address</label>
+                                <input type="text" id="pickup">
+
+                                <label for="destination">Destination address</label>
+                                <input type="text" id="destination">
+                                
+                                <label for="service">Service</label>
+                                <select id="service">
+                                    <option data-price="80">Home moving</option>
+                                    <option data-price="120">Office moving</option> 
+                                    <option data-price="50">Furniture moving</option>
+                                </select>
+
+                                <label for="vehicle">Vehicle</label>
+                                <select id="vehicle">
+                                    <option data-price="20">Small van</option>
+                                    <option data-price="40">Medium truck</option>
+                                    <option data-price="70">Large truck</option>
+                                    </select>
+
+                                    <p>Estimated price: <strong id="price-summary"></strong></p>
+                                    
                                 <button type="submit" class="button">Confirm Booking</button>
                                 <p id="form-message" role="status"></p>
                             </form>

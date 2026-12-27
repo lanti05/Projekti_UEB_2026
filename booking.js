@@ -1,4 +1,15 @@
 $(function () {
+  function getPrice() {
+    return Number($('#service option:selected').data('price'))+
+    Number($('#vehicle option:selected').data('price'));
+  }
+
+  function updatePrice() {
+    $('#price-summary').text(getPrice() + ' €');
+  }
+
+  $('#service, #vehicle').on('change', updatePrice);
+  updatePrice();
   $('#booking-form').on('submit', function (event) {
     event.preventDefault();
     $('.error').remove();
@@ -26,5 +37,28 @@ $(function () {
     if (!time) showError('#time', 'Choose a time.');
 
     if (valid) $('#form-message').text('All fields are valid.');
+    
+    const pickup = $('#pickup').val().trim();
+const destination = $('#destination').val().trim();
+
+if (pickup.length < 3) showError('#pickup', 'Enter the pickup address.');
+if (destination.length < 3) showError('#destination', 'Enter the destination.');
+
+if (valid) {
+  const bookings = JSON.parse(localStorage.getItem('bookings')) || [];
+  const booking = {
+    id: 'ME-' + Date.now(),
+    name, email, phone, date, time, pickup, destination,
+    service: $('#service').val(),
+    vehicle: $('#vehicle').val(),
+    price: getPrice(),
+    status: 'Confirmed'
+  };
+  bookings.push(booking);
+  localStorage.setItem('bookings', JSON.stringify(bookings));
+  this.reset();
+  updatePrice();
+  $('#form-message').text('Booking saved: ' + booking.id);
+}
   });
 });
