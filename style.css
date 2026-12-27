@@ -284,3 +284,33 @@ button.button:hover {
   background: #174e75;
   color: #ffffff;
 }
+
+.quote-draft {
+  padding: 1rem;
+  border: 1px solid #d5dfe8;
+  border-radius: 0.5rem;
+  background: #f7f8fa;
+}
+
+.quote-draft h3 {
+  margin: 0;
+}
+
+.quote-draft p {
+  margin: 0.5rem 0;
+}
+
+.draft-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.draft-actions button {
+  font: inherit;
+  cursor: pointer;
+}
+
+#draft-status:empty {
+  margin: 0;
+}

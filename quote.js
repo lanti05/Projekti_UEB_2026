@@ -44,6 +44,48 @@ const basePrices = {
   furniture: 45
 };
 
+const draftKey = "moveEasyQuoteDraft";
+const draftStatus = document.querySelector("#draft-status");
+
+document.querySelector("#save-draft").addEventListener("click", () => {
+  const fields = quoteForm.elements;
+  const draft = {
+    service: fields.service.value,
+    rooms: fields.rooms.value,
+    distance: fields.distance.value,
+    floors: fields.floors.value,
+    elevator: fields.elevator.checked,
+    packing: fields.packing.checked
+  };
+  try {
+    localStorage.setItem(draftKey, JSON.stringify(draft));
+    draftStatus.textContent = "Draft saved on this device.";
+  } catch {
+    draftStatus.textContent = "Could not save the draft in this browser.";
+  }
+});
+
+document.querySelector("#restore-draft").addEventListener("click", () => {
+  try {
+    const draft = JSON.parse(localStorage.getItem(draftKey));
+    if (!draft || typeof draft !== "object") {
+      draftStatus.textContent = "No saved draft found.";
+      return;
+    }
+    const fields = quoteForm.elements;
+    fields.service.value = Object.hasOwn(basePrices, draft.service) ? draft.service : "";
+    ["rooms", "distance", "floors"].forEach((name) => {
+      fields[name].value = typeof draft[name] === "string" ? draft[name] : "";
+    });
+    fields.elevator.checked = draft.elevator === true;
+    fields.packing.checked = draft.packing === true;
+    updateSummary();
+    draftStatus.textContent = "Draft restored.";
+  } catch {
+    draftStatus.textContent = "Could not restore the saved draft.";
+  }
+});
+
 function calculateQuote() {
   if (!quoteForm.checkValidity()) {
     return null;
