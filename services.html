@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Explore home, office, furniture transport and packing services from MoveEasy.">
   <title>Our Services | MoveEasy</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="services.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="services-map.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -26,7 +29,9 @@
     <section class="services-hero" aria-labelledby="services-title">
       <p class="section-label">What we offer</p>
       <h1 id="services-title">Our Services</h1>
-      <p>Explore moving options for your home, workplace and individual items.</p>
+      <h2>Moving Services for Every Need</h2>
+      <p>Whether you're relocating your home, moving your office, or transporting a single piece of furniture, MoveEasy offers moving solutions tailored to your needs. From packing and loading to transportation and unloading, we help make every stage of your move easier to manage.</p>
+      <p>Explore our services below to find the right option for your move in Prishtina.</p>
     </section>
 
     <section class="services-list" aria-labelledby="moving-services-title">
@@ -111,6 +116,19 @@
       </div>
     </section>
 
+    <section class="service-map-section" aria-labelledby="service-map-title">
+      <div class="service-map-copy">
+        <p class="section-label">Where we move</p>
+        <h2 id="service-map-title">Service Area</h2>
+        <p>MoveEasy plans moves in Prishtina. Explore the city map, then enter your pickup and destination when booking.</p>
+        <a class="quote-link" href="booking.html">Book a Move</a>
+      </div>
+      <div class="service-map-panel">
+        <div id="service-map" aria-label="Map of the Prishtina service area"></div>
+        <p id="map-status" class="map-status" role="status">The interactive map requires an internet connection.</p>
+        <a class="map-external-link" href="https://www.openstreetmap.org/?mlat=42.6629&amp;mlon=21.1655#map=13/42.6629/21.1655">Open Prishtina in OpenStreetMap</a>
+      </div>
+    </section>
     <section class="quote-prompt" aria-labelledby="quote-prompt-title">
       <div>
         <h2 id="quote-prompt-title">Planning a move?</h2>

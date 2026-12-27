@@ -410,3 +410,103 @@ body {
     gap: 1rem;
   }
 }
+
+.service-area {
+  padding: 3rem 5%;
+  background: #e5eff7;
+}
+
+.service-area h2 {
+  margin: 0 0 0.75rem;
+  color: #173f5a;
+}
+
+.service-area p:not(.section-label) {
+  max-width: 720px;
+  color: #43576a;
+  line-height: 1.6;
+}
+
+.area-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+  margin: 1.25rem 0;
+  padding: 0;
+  list-style: none;
+  color: #174e75;
+  font-weight: bold;
+}
+
+.area-list li::before {
+  content: "•";
+  margin-right: 0.4rem;
+}
+
+.home-footer {
+  padding: 2.5rem 5% 1rem;
+  background: #173f5a;
+  color: #ffffff;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 2rem;
+}
+
+.footer-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.home-footer h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.home-footer p,
+.home-footer address {
+  line-height: 1.6;
+}
+
+.home-footer a {
+  color: #ffffff;
+}
+
+.home-footer a:hover,
+.home-footer a:focus-visible {
+  text-decoration: underline;
+}
+
+.home-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-footer li + li {
+  margin-top: 0.4rem;
+}
+
+.home-footer address {
+  font-style: normal;
+}
+
+.home-footer address p {
+  margin: 0.3rem 0;
+}
+
+.footer-note {
+  color: #c5dce8;
+  font-size: 0.85rem;
+}
+
+.footer-bottom {
+  margin: 2rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid #44718b;
+  color: #d5e6ef;
+  font-size: 0.9rem;
+}
