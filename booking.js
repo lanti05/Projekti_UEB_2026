@@ -35,8 +35,6 @@ $(function () {
     if (!/^\+?[0-9\s-]{8,15}$/.test(phone)) showError('#phone', 'Enter a valid phone number.');
     if (!date || date < today) showError('#date', 'Choose today or a later date.');
     if (!time) showError('#time', 'Choose a time.');
-
-    if (valid) $('#form-message').text('All fields are valid.');
     
     const pickup = $('#pickup').val().trim();
 const destination = $('#destination').val().trim();

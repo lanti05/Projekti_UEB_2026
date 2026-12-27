@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>MoveEasy | Book a Move</title>
         <link rel ="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
         </head>
         <body>
             <header class="site-header">
@@ -44,7 +45,10 @@
 
                                 <label for="destination">Destination address</label>
                                 <input type="text" id="destination">
-                                
+                                <p>Click the map: first pickup, then destination.</p>
+                                <div id="map" style="height: 300px"></div>
+                                <p id="distance"></p>
+                            
                                 <label for="service">Service</label>
                                 <select id="service">
                                     <option data-price="80">Home moving</option>
@@ -71,5 +75,7 @@
                     </footer>
                     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
                     <script src="booking.js"></script>
+                    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+                    <script src="map.js"></script>
                 </body>
                 </html>
